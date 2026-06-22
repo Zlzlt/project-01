@@ -1,0 +1,4 @@
+target/
+.idea/
+*.iml
+.cursor/mcp.json
